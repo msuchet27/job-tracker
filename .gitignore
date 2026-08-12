@@ -1,0 +1,34 @@
+# === Secrets & Credentials ===
+.env
+.env.local
+*.key
+*.pem
+api_keys.txt
+config.local.js
+secrets.json
+
+# === Google Apps Script ===
+.clasp.json
+appsscript.json
+clasp_credentials.json
+
+# === IDE & OS ===
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+node_modules/
+.git/
+
+# === Logs & Temp ===
+*.log
+logs/
+tmp/
+temp/
+
+# === User-specific configs ===
+MY_SHEET_ID.js
+MY_CONFIG.js
+local_test_*.js
